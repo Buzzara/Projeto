@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buzzara</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <!-- Logo -->
+        <div class="logo">
+            <a href="#">
+                <span class="logo-white">BU</span><span class="logo-orange">ZZ</span><span class="logo-white">ARA</span>
+            </a>
+        </div>
+
+        <!-- Menu de Gênero -->
+        <nav class="gender-menu">
+
+            <a href="#" class="gender-item active" aria-pressed="true">
+                <span>Mulheres</span>
+            </a>
+
+            <a href="#" class="gender-item middle" aria-pressed="false">
+                <span>Trans</span>
+            </a>
+
+            <a href="#" class="gender-item" aria-pressed="false">
+                <span>Homens</span>
+            </a>
+
+        </nav>
+
+        <!-- Área da Direita -->
+        <div class="header-actions">
+
+            <a href="#" class="register">
+                Cadastre-se Grátis
+            </a>
+
+            <div class="bottom-actions">
+
+                <a href="#" class="login">
+
+                    <svg class="icon" viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="2" />
+                        <path d="M5 19c0-3.5 3-6 7-6s7 2.5 7 6" stroke="currentColor" stroke-width="2" />
+                    </svg>
+
+                    <span>Entrar</span>
+
+                </a>
+
+                <a href="#" class="favorites">
+
+                    <svg class="heart-icon" viewBox="0 0 24 24">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5
+                 2 5.42 4.42 3 7.5 3
+                 c1.74 0 3.41.81 4.5 2.09
+                 C13.09 3.81 14.76 3 16.5 3
+                 19.58 3 22 5.42 22 8.5
+                 c0 3.78-3.4 6.86-8.55 11.54
+                 L12 21.35z" />
+                    </svg>
+
+                    <span class="favorites-count">33</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </header>
+
+
+    <!-- Categorias de Atendimento -->
+
+    <div class="filtro-atendimento">
+
+        <!-- Atendimento Presencial -->
+        <a href="#" class="categoria" aria-pressed="false">
+
+            <img src="img/icones/presencial.svg" alt="Atendimento Presencial" class="icone-filtro">
+
+            <span>Atendimento Presencial</span>
+
+        </a>
+
+
+        <!-- Atendimento Virtual -->
+        <a href="#" class="categoria" aria-pressed="false">
+
+            <img src="img/icones/virtual.svg" alt="Atendimento Virtual" class="icone-filtro">
+
+            <span>Atendimento Virtual</span>
+
+        </a>
+
+
+        <!-- Estabelecimentos Físicos -->
+        <a href="#" class="categoria" aria-pressed="false">
+
+            <img src="img/icones/fisicos.svg" alt="Estabelecimentos Físicos" class="icone-filtro">
+
+            <span>Estabelecimentos Físicos</span>
+
+        </a>
+
+    </div>
+
+
+    <!-- =================== FILTRO DE CIDADES =================== -->
+
+    <section class="busca-cidades">
+
+        <!-- Linha superior -->
+
+        <div class="top-filtros">
+
+            <button class="btn-localizacao">
+
+                <span>Me localize</span>
+
+                <i class="fa-solid fa-location-dot"></i>
+
+            </button>
+
+
+            <button class="btn-cidades">
+
+                <span>Listas de cidades</span>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- Linha inferior -->
+
+        <div class="linha-pesquisa">
+
+            <div class="barra-pesquisa">
+
+                <button class="btn-microfone">
+                    <i class="fa-solid fa-microphone"></i>
+                </button>
+
+                <input type="text" placeholder="Buscar por cidade ou região">
+
+                <button class="btn-lupa">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+            </div>
+
+            <div class="divisor-relevancia"></div>
+
+            <button class="btn-relevancia">
+
+                <i class="fa-solid fa-arrow-up-wide-short"></i>
+
+                <span>Mais relevantes</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PAINEL DE FILTROS ================= -->
+
+    <aside class="painel-filtros">
+
+        <!-- ================= BUSCA DE ANUNCIANTE ================= -->
+
+        <div class="busca-anunciante">
+
+            <button class="btn-busca-anunciante">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+            <input type="text" placeholder="Buscar anunciante">
+
+        </div>
+
+        <!-- ================= VALOR ================= -->
+
+        <section class="filtro-bloco">
+
+            <div class="cabecalho-valor">
+
+                <h3 class="titulo-filtro">
+                    Valor
+                </h3>
+
+                <div class="campo-valor">
+
+                    <span>R$</span>
+
+                    <input type="number" class="input-valor" placeholder="0">
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= SLIDER DUPLO ================= -->
+
+            <div class="slider-duplo">
+
+                <!-- Barra cinza -->
+                <div id="sliderTrilho" class="slider-trilho"></div>
+
+                <!-- Barra amarela -->
+                <div id="sliderSelecao" class="slider-selecao"></div>
+
+                <!-- Controle mínimo -->
+                <div id="thumbMin" class="thumb thumb-min"></div>
+
+                <!-- Controle máximo -->
+                <div id="thumbMax" class="thumb thumb-max"></div>
+
+            </div>
+
+            <div class="valor-limites">
+
+                <span class="valor-minimo">
+                    R$ 0
+                </span>
+
+                <span class="valor-maximo">
+                    R$ 2.000+
+                </span>
+
+            </div>
+
+            <!-- Opções -->
+
+            <div class="opcao-valor">
+
+                <input type="checkbox" id="luxo">
+
+                <label for="luxo" class="opcao-label">
+
+                    <span class="texto-opcao">Luxo</span>
+
+                    <span class="slider-switch"></span>
+
+                </label>
+
+
+            </div>
+
+            <div class="opcao-valor">
+
+                <input type="checkbox" id="economicas">
+
+                <label for="economicas" class="opcao-label">
+
+                    <span class="texto-opcao">Econômicas</span>
+
+                    <span class="slider-switch"></span>
+
+                </label>
+
+            </div>
+
+
+        </section>
+
+        <!-- ================= IDADE ================= -->
+        <section class="filtro-bloco filtro-idade">
+
+            <h3 class="titulo-filtro">Idade</h3>
+
+            <div class="slider-duplo slider-idade" aria-label="Faixa de idade">
+                <div id="idadeSliderTrilho" class="slider-trilho"></div>
+                <div id="idadeSliderSelecao" class="slider-selecao"></div>
+
+                <div id="idadeThumbMin" class="thumb thumb-min" role="slider" aria-label="Idade mínima" tabindex="0"></div>
+                <div id="idadeThumbMax" class="thumb thumb-max" role="slider" aria-label="Idade máxima" tabindex="0"></div>
+            </div>
+
+            <div class="valor-limites limites-idade">
+                <span class="idade-minima">18</span>
+                <span class="idade-maxima">60+</span>
+            </div>
+
+            <div class="categorias-idade" aria-label="Categorias de idade">
+                <button type="button" class="categoria-idade" aria-pressed="false">Ninfetas</button>
+                <button type="button" class="categoria-idade" aria-pressed="false">Milfs</button>
+            </div>
+
+        </section>
+
+        <!-- ================= LOCAL ================= -->
+        <section class="filtro-bloco filtro-local">
+
+            <h3 class="titulo-filtro">Local</h3>
+
+            <div class="opcoes-local">
+                <button type="button" class="opcao-multipla opcao-local" aria-pressed="false">Local Próprio</button>
+                <button type="button" class="opcao-multipla opcao-local" aria-pressed="false">Moteis</button>
+                <button type="button" class="opcao-multipla opcao-local" aria-pressed="false">Hotel</button>
+                <button type="button" class="opcao-multipla opcao-local" aria-pressed="false">A domicílio</button>
+                <button type="button" class="opcao-multipla opcao-local" aria-pressed="false">Festas</button>
+                <button type="button" class="opcao-multipla opcao-local" aria-pressed="false">Viagens</button>
+            </div>
+
+        </section>
+
+        <!-- ================= FORMA DE PAGAMENTO ================= -->
+        <section class="filtro-bloco filtro-pagamento">
+
+            <h3 class="titulo-filtro">Forma de pagamento</h3>
+
+            <div class="opcoes-pagamento">
+                <button type="button" class="opcao-multipla opcao-pagamento" aria-pressed="false">
+                    <i class="fa-brands fa-pix" aria-hidden="true"></i><span>PIX</span>
+                </button>
+                <button type="button" class="opcao-multipla opcao-pagamento" aria-pressed="false">
+                    <i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i><span>Dinheiro</span>
+                </button>
+                <button type="button" class="opcao-multipla opcao-pagamento" aria-pressed="false">
+                    <i class="fa-regular fa-credit-card" aria-hidden="true"></i><span>Cartão de Crédito</span>
+                </button>
+                <button type="button" class="opcao-multipla opcao-pagamento" aria-pressed="false">
+                    <i class="fa-regular fa-credit-card" aria-hidden="true"></i><span>Cartão de Débito</span>
+                </button>
+            </div>
+
+        </section>
+
+        <!-- ================= APARÊNCIA ================= -->
+        <section class="filtro-bloco filtro-aparencia">
+
+            <h3 class="titulo-filtro">Aparência</h3>
+
+            <div class="conteudo-acordeao">
+
+                <details class="lista-suspensa">
+                    <summary>Cor do cabelo <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                    <div class="opcoes-lista">
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Loiro</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Castanho</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Preto</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Ruivo</button>
+                    </div>
+                </details>
+
+                <details class="lista-suspensa">
+                    <summary>Cor da pele <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                    <div class="opcoes-lista">
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Branca</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Morena</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Negra</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Oriental</button>
+                    </div>
+                </details>
+
+                <details class="lista-suspensa">
+                    <summary>Peitos <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                    <div class="opcoes-lista">
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Pequenos</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Médios</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Grandes</button>
+                    </div>
+                    <div class="caixas-aparencia">
+                        <button type="button" class="caixa-aparencia" aria-pressed="false">Silicone</button>
+                        <button type="button" class="caixa-aparencia" aria-pressed="false">Naturais</button>
+                    </div>
+                </details>
+
+                <details class="lista-suspensa">
+                    <summary>Altura <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                    <div class="opcoes-lista">
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Alta</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Normal</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Pequena</button>
+                    </div>
+                    <div class="faixa-altura">
+                        <label>De:<input type="text" inputmode="decimal" maxlength="4" value="0" aria-label="Altura mínima em metros"></label>
+                        <label>Até:<input type="text" inputmode="decimal" maxlength="4" value="0" aria-label="Altura máxima em metros"></label>
+                    </div>
+                </details>
+
+                <details class="lista-suspensa">
+                    <summary>Olhos <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                    <div class="opcoes-lista">
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Castanhos</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Azuis</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Verdes</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Mel</button>
+                    </div>
+                </details>
+
+                <details class="lista-suspensa">
+                    <summary>Pubis <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                    <div class="opcoes-lista">
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Peludas</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Lisinhas</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Desenhadas</button>
+                    </div>
+                </details>
+
+            </div>
+
+        </section>
+
+        <!-- ================= SERVIÇOS ================= -->
+        <section class="filtro-bloco filtro-servicos">
+
+            <h3 class="titulo-filtro">Serviços</h3>
+
+            <div class="categorias-servicos">
+                <button type="button" class="categoria-servico" aria-pressed="false">Fetiche</button>
+                <button type="button" class="categoria-servico" aria-pressed="false">Podolatria</button>
+                <button type="button" class="categoria-servico" aria-pressed="false">Garganta profunda</button>
+                <button type="button" class="categoria-servico" aria-pressed="false">Anal</button>
+            </div>
+
+        </section>
+
+    </aside>
+
+    <!-- ================= RODAPÉ ================= -->
+    <footer class="rodape">
+
+        <div class="rodape-conteudo">
+
+            <div class="rodape-marca">
+                <div class="redes-sociais" aria-label="Redes sociais">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                </div>
+                <span class="cnpj">CNPJ 369369369369369</span>
+            </div>
+
+            <nav class="rodape-coluna" aria-label="Links institucionais">
+                <a href="#">Termos de Contrato</a>
+                <a href="#">Fale conosco</a>
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Cookies</a>
+                <a href="#">Segurança</a>
+            </nav>
+
+            <nav class="rodape-coluna" aria-label="Regiões atendidas">
+                <a href="#">Norte</a>
+                <a href="#">Nordeste</a>
+                <a href="#">Sul</a>
+                <a href="#">Sudeste</a>
+                <a href="#">Centro Oeste</a>
+            </nav>
+
+            <div class="rodape-vazio" aria-hidden="true"></div>
+
+            <div class="rodape-social">
+                <a href="#" class="denuncie">Denuncie Anúncio<br>Aqui</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="../script.js"></script>
+
+</body>
+
+</html>
