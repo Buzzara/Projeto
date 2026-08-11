@@ -167,7 +167,7 @@
 
             <button class="btn-relevancia">
 
-                <i class="fa-solid fa-arrow-up-wide-short"></i>
+                <img class="icone-relevancia" src="img/icones/maisrelevantes.svg" alt="">
 
                 <span>Mais relevantes</span>
 
@@ -177,9 +177,9 @@
 
     </section>
 
-    <!-- ================= PAINEL DE FILTROS ================= -->
-
-    <aside class="painel-filtros">
+    <main class="conteudo-principal">
+        <!-- ================= PAINEL DE FILTROS ================= -->
+        <aside class="painel-filtros">
 
         <!-- ================= BUSCA DE ANUNCIANTE ================= -->
 
@@ -303,21 +303,7 @@
                 <button type="button" class="categoria-idade" aria-pressed="false">Milfs</button>
             </div>
 
-        </section>
 
-        <!-- ================= LOCAL ================= -->
-        <section class="filtro-bloco filtro-local">
-
-            <h3 class="titulo-filtro">Local</h3>
-
-            <div class="opcoes-local">
-                <button type="button" class="opcao-multipla opcao-local" aria-pressed="false">Local Próprio</button>
-                <button type="button" class="opcao-multipla opcao-local" aria-pressed="false">Moteis</button>
-                <button type="button" class="opcao-multipla opcao-local" aria-pressed="false">Hotel</button>
-                <button type="button" class="opcao-multipla opcao-local" aria-pressed="false">A domicílio</button>
-                <button type="button" class="opcao-multipla opcao-local" aria-pressed="false">Festas</button>
-                <button type="button" class="opcao-multipla opcao-local" aria-pressed="false">Viagens</button>
-            </div>
 
         </section>
 
@@ -343,39 +329,86 @@
 
         </section>
 
+        <!-- ================= IDADE ================= -->
+        <section class="filtro-bloco filtro-idade">
+
+            <div class="cabecalho-idade">
+                <h3 class="titulo-filtro">Idade</h3>
+                <img class="icone-titulo-idade" src="img/icones/idade.svg" alt="">
+            </div>
+
+            <div class="slider-duplo slider-idade" aria-label="Faixa de idade">
+                <div id="idadeSliderTrilho" class="slider-trilho"></div>
+                <div id="idadeSliderSelecao" class="slider-selecao"></div>
+
+                <div id="idadeThumbMin" class="thumb thumb-min" role="slider" aria-label="Idade mínima" tabindex="0"></div>
+                <div id="idadeThumbMax" class="thumb thumb-max" role="slider" aria-label="Idade máxima" tabindex="0"></div>
+            </div>
+
+            <div class="valor-limites limites-idade">
+                <span class="idade-minima">18</span>
+                <span class="idade-maxima">60+</span>
+            </div>
+
+            <div class="categorias-idade" aria-label="Categorias de idade">
+                <button type="button" class="categoria-idade" aria-pressed="false">Ninfetas</button>
+                <button type="button" class="categoria-idade" aria-pressed="false">Milfs</button>
+            </div>
+
+        </section>
+
         <!-- ================= APARÊNCIA ================= -->
         <section class="filtro-bloco filtro-aparencia">
 
-            <h3 class="titulo-filtro">Aparência</h3>
+            <div class="cabecalho-aparencia">
+                <h3 class="titulo-filtro">Aparência</h3>
+                <img class="icone-titulo-aparencia" src="img/icones/aparencia.svg" alt="">
+            </div>
 
             <div class="conteudo-acordeao">
 
-                <details class="lista-suspensa">
+                <details class="lista-suspensa lista-aparencia-grade">
                     <summary>Cor do cabelo <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
                     <div class="opcoes-lista">
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Loiro</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Loira</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Morena</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Ruiva</button>
                         <button type="button" class="opcao-multipla" aria-pressed="false">Castanho</button>
                         <button type="button" class="opcao-multipla" aria-pressed="false">Preto</button>
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Ruivo</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Colorido</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Grisalho</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Sem cabelo</button>
                     </div>
                 </details>
 
-                <details class="lista-suspensa">
-                    <summary>Cor da pele <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                <details class="lista-suspensa lista-aparencia-grade">
+                    <summary>Etinia <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
                     <div class="opcoes-lista">
                         <button type="button" class="opcao-multipla" aria-pressed="false">Branca</button>
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Morena</button>
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Negra</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Cabocla</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Cafuza</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Indígena</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Mestiça</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Mulata</button>
                         <button type="button" class="opcao-multipla" aria-pressed="false">Oriental</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Parda</button>
+                        <button type="button" class="opcao-multipla" aria-pressed="false">Preta</button>
                     </div>
                 </details>
 
-                <details class="lista-suspensa">
+                <details class="lista-suspensa lista-aparencia-grade">
                     <summary>Peitos <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
-                    <div class="opcoes-lista">
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Pequenos</button>
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Médios</button>
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Grandes</button>
+                    <div class="opcoes-lista opcoes-peitos">
+                        <label class="opcao-peito-confirmacao">
+                            <input type="checkbox" name="tamanho-peitos" value="pequenos">
+                            <span class="caixa-confirmacao-peito" aria-hidden="true"></span>
+                            <span>Pequenos</span>
+                        </label>
+                        <label class="opcao-peito-confirmacao">
+                            <input type="checkbox" name="tamanho-peitos" value="grandes">
+                            <span class="caixa-confirmacao-peito" aria-hidden="true"></span>
+                            <span>Grandes</span>
+                        </label>
                     </div>
                     <div class="caixas-aparencia">
                         <button type="button" class="caixa-aparencia" aria-pressed="false">Silicone</button>
@@ -385,10 +418,15 @@
 
                 <details class="lista-suspensa">
                     <summary>Altura <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
-                    <div class="opcoes-lista">
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Alta</button>
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Normal</button>
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Pequena</button>
+                    <div class="slider-duplo slider-aparencia" aria-label="Faixa de altura">
+                        <div id="alturaSliderTrilho" class="slider-trilho"></div>
+                        <div id="alturaSliderSelecao" class="slider-selecao"></div>
+                        <div id="alturaThumbMin" class="thumb thumb-min" role="slider" aria-label="Altura mínima" tabindex="0"></div>
+                        <div id="alturaThumbMax" class="thumb thumb-max" role="slider" aria-label="Altura máxima" tabindex="0"></div>
+                    </div>
+                    <div class="valor-limites limites-aparencia">
+                        <span class="altura-slider-minimo">0</span>
+                        <span class="altura-slider-maximo">2,99</span>
                     </div>
                     <div class="faixa-altura">
                         <label>De:<input type="text" inputmode="decimal" maxlength="4" value="0" aria-label="Altura mínima em metros"></label>
@@ -397,24 +435,100 @@
                 </details>
 
                 <details class="lista-suspensa">
+                    <summary>Pés <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                    <div class="slider-duplo slider-aparencia" aria-label="Faixa de tamanho dos pés">
+                        <div id="pesSliderTrilho" class="slider-trilho"></div>
+                        <div id="pesSliderSelecao" class="slider-selecao"></div>
+                        <div id="pesThumbMin" class="thumb thumb-min" role="slider" aria-label="Tamanho mínimo dos pés" tabindex="0"></div>
+                        <div id="pesThumbMax" class="thumb thumb-max" role="slider" aria-label="Tamanho máximo dos pés" tabindex="0"></div>
+                    </div>
+                    <div class="valor-limites limites-aparencia">
+                        <span class="pes-slider-minimo">20</span>
+                        <span class="pes-slider-maximo">49</span>
+                    </div>
+                    <div class="faixa-pes">
+                        <label>De:<input type="text" inputmode="numeric" maxlength="2" value="0" aria-label="Tamanho mínimo dos pés"></label>
+                        <label>Até:<input type="text" inputmode="numeric" maxlength="3" value="0" aria-label="Tamanho máximo dos pés"></label>
+                    </div>
+                </details>
+
+                <details class="lista-suspensa lista-aparencia-grade">
                     <summary>Olhos <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
-                    <div class="opcoes-lista">
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Castanhos</button>
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Azuis</button>
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Verdes</button>
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Mel</button>
+                    <div class="opcoes-lista opcoes-olhos" aria-label="Cor dos olhos">
+                        <label class="opcao-aparencia-confirmacao"><input type="checkbox" name="olhos" value="castanhos"><span class="caixa-confirmacao-peito" aria-hidden="true"></span><span>Castanhos</span></label>
+                        <label class="opcao-aparencia-confirmacao"><input type="checkbox" name="olhos" value="azuis"><span class="caixa-confirmacao-peito" aria-hidden="true"></span><span>Azuis</span></label>
+                        <label class="opcao-aparencia-confirmacao"><input type="checkbox" name="olhos" value="verdes"><span class="caixa-confirmacao-peito" aria-hidden="true"></span><span>Verdes</span></label>
+                        <label class="opcao-aparencia-confirmacao"><input type="checkbox" name="olhos" value="mel"><span class="caixa-confirmacao-peito" aria-hidden="true"></span><span>Mel</span></label>
+                        <label class="opcao-aparencia-confirmacao"><input type="checkbox" name="olhos" value="pretos"><span class="caixa-confirmacao-peito" aria-hidden="true"></span><span>Pretos</span></label>
                     </div>
                 </details>
 
-                <details class="lista-suspensa">
+                <details class="lista-suspensa lista-aparencia-grade">
                     <summary>Pubis <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
-                    <div class="opcoes-lista">
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Peludas</button>
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Lisinhas</button>
-                        <button type="button" class="opcao-multipla" aria-pressed="false">Desenhadas</button>
+                    <div class="opcoes-lista opcoes-pubis" aria-label="Estilos de púbis">
+                        <label class="opcao-aparencia-confirmacao"><input type="checkbox" name="pubis" value="peludas"><span class="caixa-confirmacao-peito" aria-hidden="true"></span><span>Peludas</span></label>
+                        <label class="opcao-aparencia-confirmacao"><input type="checkbox" name="pubis" value="lisinhas"><span class="caixa-confirmacao-peito" aria-hidden="true"></span><span>Lisinhas</span></label>
+                        <label class="opcao-aparencia-confirmacao"><input type="checkbox" name="pubis" value="desenhadas"><span class="caixa-confirmacao-peito" aria-hidden="true"></span><span>Desenhadas</span></label>
                     </div>
                 </details>
 
+                <div class="opcao-valor opcao-aparencia-toggle">
+                    <input type="checkbox" id="tatuagens">
+                    <label for="tatuagens" class="opcao-label">
+                        <span class="texto-opcao">Tatuagens</span>
+                        <span class="slider-switch"></span>
+                    </label>
+                </div>
+
+                <div class="opcao-valor opcao-aparencia-toggle">
+                    <input type="checkbox" id="piercings">
+                    <label for="piercings" class="opcao-label">
+                        <span class="texto-opcao">Piercings</span>
+                        <span class="slider-switch"></span>
+                    </label>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= LOCAL ================= -->
+        <section class="filtro-bloco filtro-local">
+
+            <div class="cabecalho-local">
+                <h3 class="titulo-filtro">Local</h3>
+                <img class="icone-titulo-local" src="img/icones/local.svg" alt="">
+            </div>
+
+            <div class="opcoes-local" aria-label="Opções de local">
+                <button type="button" class="categoria-servico categoria-lado-esquerdo" aria-pressed="false">Local Próprio</button>
+                <button type="button" class="categoria-servico categoria-lado-direito" aria-pressed="false">Motéis</button>
+                <button type="button" class="categoria-servico categoria-lado-esquerdo" aria-pressed="false">Presença</button>
+                <button type="button" class="categoria-servico categoria-lado-direito" aria-pressed="false">Hotel</button>
+                <button type="button" class="categoria-servico categoria-lado-esquerdo" aria-pressed="false">A domicílio</button>
+                <button type="button" class="categoria-servico categoria-lado-direito" aria-pressed="false">Viagens</button>
+            </div>
+
+            <div class="categoria-localizacao">
+                <div class="cabecalho-localizacao">
+                    <h4 class="titulo-localizacao">Localização</h4>
+                    <img class="icone-titulo-local" src="img/icones/localizacao.svg" alt="">
+                </div>
+
+                <div class="busca-anunciante busca-local">
+                    <button type="button" class="btn-busca-anunciante" aria-label="Buscar local">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    </button>
+                    <input type="text" placeholder="Buscar por Bairro" aria-label="Buscar por Bairro">
+                </div>
+
+                <div class="categorias-servicos categorias-regioes" aria-label="Regiões">
+                    <button type="button" class="categoria-servico categoria-regiao-centro categoria-largura-total" aria-pressed="false">Centro</button>
+                    <button type="button" class="categoria-servico categoria-lado-esquerdo" aria-pressed="false">Norte</button>
+                    <button type="button" class="categoria-servico categoria-lado-direito" aria-pressed="false">Leste</button>
+                    <button type="button" class="categoria-servico categoria-lado-esquerdo" aria-pressed="false">Oeste</button>
+                    <button type="button" class="categoria-servico categoria-lado-direito" aria-pressed="false">Sul</button>
+                </div>
             </div>
 
         </section>
@@ -422,18 +536,333 @@
         <!-- ================= SERVIÇOS ================= -->
         <section class="filtro-bloco filtro-servicos">
 
-            <h3 class="titulo-filtro">Serviços</h3>
+            <div class="cabecalho-servicos">
+                <h3 class="titulo-filtro">Serviços</h3>
+                <img class="icone-titulo-servicos" src="img/icones/serviços.svg" alt="">
+            </div>
 
-            <div class="categorias-servicos">
-                <button type="button" class="categoria-servico" aria-pressed="false">Fetiche</button>
-                <button type="button" class="categoria-servico" aria-pressed="false">Podolatria</button>
-                <button type="button" class="categoria-servico" aria-pressed="false">Garganta profunda</button>
-                <button type="button" class="categoria-servico" aria-pressed="false">Anal</button>
+            <details class="lista-suspensa lista-servicos lista-fetiches-grade">
+                <summary>Fetiches <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                <div class="opcoes-fetiches" aria-label="Opções de fetiches">
+                    <button type="button" class="opcao-multipla opcao-fetiche-largura-total" aria-pressed="false">Oral sem preservativos</button>
+                    <button type="button" class="opcao-multipla opcao-fetiche-coluna-esquerda" aria-pressed="false">Garganta<br>profunda</button>
+                    <button type="button" class="opcao-multipla" aria-pressed="false">Beijo de<br>língua</button>
+                    <button type="button" class="opcao-multipla opcao-fetiche-coluna-esquerda" aria-pressed="false">Anal</button>
+                    <button type="button" class="opcao-multipla" aria-pressed="false">Beijo<br>grego</button>
+                    <button type="button" class="opcao-multipla opcao-fetiche-coluna-esquerda" aria-pressed="false">Podolatria</button>
+                    <button type="button" class="opcao-multipla" aria-pressed="false">Facefuck</button>
+                    <button type="button" class="opcao-multipla opcao-fetiche-coluna-esquerda" aria-pressed="false">Masturbação</button>
+                    <button type="button" class="opcao-multipla" aria-pressed="false">Squirt</button>
+                    <button type="button" class="opcao-multipla opcao-fetiche-coluna-esquerda" aria-pressed="false">Quirofilia</button>
+                    <button type="button" class="opcao-multipla" aria-pressed="false">Dominação</button>
+                    <button type="button" class="opcao-multipla opcao-fetiche-coluna-esquerda" aria-pressed="false">Trampling</button>
+                    <button type="button" class="opcao-multipla" aria-pressed="false">Fisting</button>
+                    <button type="button" class="opcao-multipla opcao-fetiche-coluna-esquerda" aria-pressed="false">Bondage</button>
+                    <button type="button" class="opcao-multipla" aria-pressed="false">Roleplay</button>
+                    <button type="button" class="opcao-multipla opcao-fetiche-largura-total" aria-pressed="false">Sadomasoquismo</button>
+                    <button type="button" class="opcao-multipla opcao-fetiche-coluna-esquerda" aria-pressed="false">Chuva<br>dourada</button>
+                    <button type="button" class="opcao-multipla" aria-pressed="false">Chuva<br>marrom</button>
+                    <button type="button" class="opcao-multipla opcao-fetiche-coluna-esquerda" aria-pressed="false">Dupla<br>penetração</button>
+                    <button type="button" class="opcao-multipla" aria-pressed="false">Tripla<br>penetração</button>
+                </div>
+            </details>
+
+            <details class="lista-suspensa lista-servicos lista-atendimento-grade">
+                <summary>Atendimento <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                <div class="opcoes-atendimento" aria-label="Opções de atendimento">
+                    <label class="opcao-atendimento-confirmacao"><span>Ativo</span><input type="checkbox" name="atendimento" value="ativo"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                    <label class="opcao-atendimento-confirmacao"><span>Passivo</span><input type="checkbox" name="atendimento" value="passivo"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                    <label class="opcao-atendimento-confirmacao"><span>Gosta de comandar</span><input type="checkbox" name="atendimento" value="gosta-de-comandar"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                    <label class="opcao-atendimento-confirmacao"><span>Gosta de ser comandado</span><input type="checkbox" name="atendimento" value="gosta-de-ser-comandado"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                    <label class="opcao-atendimento-confirmacao"><span>Permite filmagem</span><input type="checkbox" name="atendimento" value="permite-filmagem"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                    <label class="opcao-atendimento-confirmacao"><span>Voyeurismo</span><input type="checkbox" name="atendimento" value="voyeurismo"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                    <label class="opcao-atendimento-confirmacao"><span>Fatasias / Uniformes</span><input type="checkbox" name="atendimento" value="fantasias-uniformes"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                    <label class="opcao-atendimento-confirmacao"><span>Acessorios Eroticos</span><input type="checkbox" name="atendimento" value="acessorios-eroticos"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                </div>
+            </details>
+
+            <details class="lista-suspensa lista-servicos">
+                <summary>Praticas <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                <div class="opcoes-praticas" aria-label="Práticas">
+                    <label class="opcao-pratica-confirmacao"><span>Sexo anal</span><input type="checkbox" name="praticas" value="sexo-anal"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                    <label class="opcao-pratica-confirmacao"><span>Sexo vaginal</span><input type="checkbox" name="praticas" value="sexo-vaginal"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                    <label class="opcao-pratica-confirmacao"><span>Sexo oral</span><input type="checkbox" name="praticas" value="sexo-oral"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                </div>
+            </details>
+
+            <details class="lista-suspensa lista-servicos">
+                <summary>Massagens <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                <div class="opcoes-praticas" aria-label="Massagens">
+                    <label class="opcao-pratica-confirmacao"><span>Massagem tradicional</span><input type="checkbox" name="massagens" value="tradicional"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                    <label class="opcao-pratica-confirmacao"><span>Massagem tântrica</span><input type="checkbox" name="massagens" value="tantrica"><span class="circulo-confirmacao" aria-hidden="true"></span></label>
+                </div>
+            </details>
+
+            <div class="opcao-valor opcao-servicos-toggle">
+                <input type="checkbox" id="conteudo">
+                <label for="conteudo" class="opcao-label">
+                    <span class="texto-opcao">Vende Conteúdo</span>
+                    <span class="slider-switch"></span>
+                </label>
             </div>
 
         </section>
 
-    </aside>
+        <!-- ================= PREFERÊNCIAS ================= -->
+        <section class="filtro-bloco filtro-preferencias">
+
+            <div class="cabecalho-preferencias">
+                <h3 class="titulo-filtro">Preferências</h3>
+                <img class="icone-titulo-preferencias" src="img/icones/preferencias.svg" alt="">
+            </div>
+
+            <div class="grupo-preferencias" aria-label="Preferências gerais">
+                <details class="lista-suspensa lista-preferencia">
+                    <summary>Experiência <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                    <div class="opcoes-lista">
+                        <div class="opcao-valor">
+                            <input type="checkbox" id="nova-no-site">
+                            <label for="nova-no-site" class="opcao-label"><span class="texto-opcao">Nova no Site</span><span class="slider-switch"></span></label>
+                        </div>
+                        <div class="opcao-valor">
+                            <input type="checkbox" id="nova-na-cidade">
+                            <label for="nova-na-cidade" class="opcao-label"><span class="texto-opcao">Nova na cidade</span><span class="slider-switch"></span></label>
+                        </div>
+                        <div class="opcao-valor">
+                            <input type="checkbox" id="de-volta-a-cidade">
+                            <label for="de-volta-a-cidade" class="opcao-label"><span class="texto-opcao">De volta à cidade</span><span class="slider-switch"></span></label>
+                        </div>
+                        <div class="opcao-valor">
+                            <input type="checkbox" id="possui-avaliacoes">
+                            <label for="possui-avaliacoes" class="opcao-label"><span class="texto-opcao">Possui avaliações</span><span class="slider-switch"></span></label>
+                        </div>
+                        <div class="opcao-valor">
+                            <input type="checkbox" id="em-expediente">
+                            <label for="em-expediente" class="opcao-label"><span class="texto-opcao">Em expediente</span><span class="slider-switch"></span></label>
+                        </div>
+                    </div>
+                </details>
+            </div>
+
+            <div class="grupo-preferencias">
+                <details class="lista-suspensa lista-preferencia">
+                    <summary>Atende <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                    <div class="opcoes-lista">
+                        <div class="opcao-valor"><input type="checkbox" id="atende-casais"><label for="atende-casais" class="opcao-label"><span class="texto-opcao">Casais</span><span class="slider-switch"></span></label></div>
+                        <div class="opcao-valor"><input type="checkbox" id="atende-homens"><label for="atende-homens" class="opcao-label"><span class="texto-opcao">Homens</span><span class="slider-switch"></span></label></div>
+                        <div class="opcao-valor"><input type="checkbox" id="atende-homens-trans"><label for="atende-homens-trans" class="opcao-label"><span class="texto-opcao">Homens trans</span><span class="slider-switch"></span></label></div>
+                        <div class="opcao-valor"><input type="checkbox" id="atende-mulheres"><label for="atende-mulheres" class="opcao-label"><span class="texto-opcao">Mulheres</span><span class="slider-switch"></span></label></div>
+                        <div class="opcao-valor"><input type="checkbox" id="atende-mulheres-trans"><label for="atende-mulheres-trans" class="opcao-label"><span class="texto-opcao">Mulheres trans</span><span class="slider-switch"></span></label></div>
+                        <div class="opcao-valor"><input type="checkbox" id="atende-nao-binario"><label for="atende-nao-binario" class="opcao-label"><span class="texto-opcao">Não binário</span><span class="slider-switch"></span></label></div>
+                    </div>
+                </details>
+            </div>
+
+            <div class="grupo-preferencias grupo-grupos">
+                <details class="lista-suspensa lista-preferencia lista-preferencia-seguinte">
+                    <summary>Grupos <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></summary>
+                    <div class="opcoes-lista">
+                        <div class="opcao-valor"><input type="checkbox" id="grupo-1-cliente"><label for="grupo-1-cliente" class="opcao-label"><span class="texto-opcao">1 cliente</span><span class="slider-switch"></span></label></div>
+                        <div class="opcao-valor"><input type="checkbox" id="grupo-2-clientes"><label for="grupo-2-clientes" class="opcao-label"><span class="texto-opcao">2 clientes</span><span class="slider-switch"></span></label></div>
+                        <div class="opcao-valor"><input type="checkbox" id="grupo-3-clientes"><label for="grupo-3-clientes" class="opcao-label"><span class="texto-opcao">3 clientes</span><span class="slider-switch"></span></label></div>
+                        <div class="opcao-valor"><input type="checkbox" id="grupo-4-ou-mais"><label for="grupo-4-ou-mais" class="opcao-label"><span class="texto-opcao">4 ou mais clientes</span><span class="slider-switch"></span></label></div>
+                    </div>
+                </details>
+            </div>
+
+        </section>
+
+        <!-- ================= OUTROS ================= -->
+        <section class="filtro-bloco filtro-outros">
+
+            <div class="cabecalho-outros">
+                <h3 class="titulo-filtro">Outros</h3>
+            </div>
+
+            <div class="categorias-outros" aria-label="Outras preferências">
+                <img class="icone-outros" src="img/icones/smoking.svg" alt="Fumante">
+                <img class="icone-outros" src="img/icones/bebida.svg" alt="Bebida">
+                <button type="button" class="categoria-outros" data-grupo="fumante" aria-pressed="false">Consumo</button>
+                <button type="button" class="categoria-outros" data-grupo="bebida" aria-pressed="false">Consumo</button>
+                <button type="button" class="categoria-outros categoria-outros-nao-consumo" data-grupo="fumante" aria-pressed="false">Não Consumo</button>
+                <button type="button" class="categoria-outros categoria-outros-nao-consumo" data-grupo="bebida" aria-pressed="false">Não Consumo</button>
+            </div>
+
+            <div class="categorias-idiomas-outros" aria-label="Idiomas">
+                <img class="icone-idiomas-outros" src="img/icones/indioma.svg" alt="Idiomas">
+                <button type="button" class="categoria-outros" data-grupo="idioma" aria-pressed="false">Alemão</button>
+                <button type="button" class="categoria-outros" data-grupo="idioma" aria-pressed="false">Espanhol</button>
+                <button type="button" class="categoria-outros" data-grupo="idioma" aria-pressed="false">Francês</button>
+                <button type="button" class="categoria-outros" data-grupo="idioma" aria-pressed="false">Inglês</button>
+                <button type="button" class="categoria-outros" data-grupo="idioma" aria-pressed="false">Italiano</button>
+                <button type="button" class="categoria-outros" data-grupo="idioma" aria-pressed="false">Portugues</button>
+                <button type="button" class="categoria-outros categoria-outros-portugues-final" data-grupo="idioma" aria-pressed="false">Linguas</button>
+            </div>
+
+        </section>
+
+        </aside>
+
+        <div class="coluna-conteudo">
+        <!-- ================= STORIES ================= -->
+        <section class="secao-stories" aria-labelledby="titulo-stories">
+            <div class="stories-cabecalho">
+                <img class="icone-titulo-stories" src="img/icones/story.svg" alt="">
+                <h2 id="titulo-stories">Stories</h2>
+            </div>
+
+            <div class="lista-stories" aria-label="Stories publicados">
+                <article class="story-card">
+                    <button class="story" type="button" aria-label="Abrir story de Amanda, online">
+                        <span class="story-avatar tom-um"><span>Foto<br>anunciante</span></span>
+                        <span class="story-video" aria-hidden="true">▣</span>
+                    </button>
+                    <span class="story-status"><span aria-hidden="true"></span>Online</span>
+                </article>
+                <article class="story-card">
+                    <button class="story" type="button" aria-label="Abrir story de Bianca, online">
+                        <span class="story-avatar tom-dois"><span>Foto<br>anunciante</span></span>
+                        <span class="story-video" aria-hidden="true">▣</span>
+                    </button>
+                    <span class="story-status"><span aria-hidden="true"></span>Online</span>
+                </article>
+                <article class="story-card">
+                    <button class="story" type="button" aria-label="Abrir story de Carol, online">
+                        <span class="story-avatar tom-tres"><span>Foto<br>anunciante</span></span>
+                        <span class="story-video" aria-hidden="true">▣</span>
+                    </button>
+                    <span class="story-status"><span aria-hidden="true"></span>Online</span>
+                </article>
+                <article class="story-card">
+                    <button class="story" type="button" aria-label="Abrir story de Daniela, online">
+                        <span class="story-avatar tom-quatro"><span>Foto<br>anunciante</span></span>
+                        <span class="story-video" aria-hidden="true">▣</span>
+                    </button>
+                    <span class="story-status"><span aria-hidden="true"></span>Online</span>
+                </article>
+                <article class="story-card">
+                    <button class="story" type="button" aria-label="Abrir story de Elisa, online">
+                        <span class="story-avatar tom-cinco"><span>Foto<br>anunciante</span></span>
+                        <span class="story-video" aria-hidden="true">▣</span>
+                    </button>
+                    <span class="story-status"><span aria-hidden="true"></span>Online</span>
+                </article>
+                <article class="story-card">
+                    <button class="story" type="button" aria-label="Abrir story de Fernanda, online">
+                        <span class="story-avatar tom-seis"><span>Foto<br>anunciante</span></span>
+                        <span class="story-video" aria-hidden="true">▣</span>
+                    </button>
+                    <span class="story-status"><span aria-hidden="true"></span>Online</span>
+                </article>
+                <article class="story-card">
+                    <button class="story" type="button" aria-label="Abrir story de Gabriela, online">
+                        <span class="story-avatar tom-dois"><span>Foto<br>anunciante</span></span>
+                        <span class="story-video" aria-hidden="true">▣</span>
+                    </button>
+                    <span class="story-status"><span aria-hidden="true"></span>Online</span>
+                </article>
+                <article class="story-card">
+                    <button class="story" type="button" aria-label="Abrir story de Helena, online">
+                        <span class="story-avatar tom-quatro"><span>Foto<br>anunciante</span></span>
+                        <span class="story-video" aria-hidden="true">▣</span>
+                    </button>
+                    <span class="story-status"><span aria-hidden="true"></span>Online</span>
+                </article>
+                <article class="story-card">
+                    <button class="story" type="button" aria-label="Abrir story de Isis, online">
+                        <span class="story-avatar tom-cinco"><span>Foto<br>anunciante</span></span>
+                        <span class="story-video" aria-hidden="true">▣</span>
+                    </button>
+                    <span class="story-status"><span aria-hidden="true"></span>Online</span>
+                </article>
+                <article class="story-card">
+                    <button class="story" type="button" aria-label="Abrir story de Júlia, online">
+                        <span class="story-avatar tom-um"><span>Foto<br>anunciante</span></span>
+                        <span class="story-video" aria-hidden="true">▣</span>
+                    </button>
+                    <span class="story-status"><span aria-hidden="true"></span>Online</span>
+                </article>
+                <article class="story-card">
+                    <button class="story" type="button" aria-label="Abrir story de Larissa, online">
+                        <span class="story-avatar tom-seis"><span>Foto<br>anunciante</span></span>
+                        <span class="story-video" aria-hidden="true">▣</span>
+                    </button>
+                    <span class="story-status"><span aria-hidden="true"></span>Online</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= ÁREAS DE ANÚNCIOS ================= -->
+        <section class="secao-anuncios" aria-labelledby="titulo-anuncios">
+            <div class="anuncios-cabecalho">
+                <h2 id="titulo-anuncios">Anunciantes em destaque</h2>
+            </div>
+            <div class="grade-anuncios" aria-label="Oito espaços reservados para anúncios">
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 1"></div>
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 2"></div>
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 3"></div>
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 4"></div>
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 5"></div>
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 6"></div>
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 7"></div>
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 8"></div>
+            </div>
+        </section>
+
+        <!-- ================= AVISOS E PROPAGANDAS ================= -->
+        <section class="faixa-avisos" aria-label="Espaços reservados para avisos e propagandas">
+            <div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 1"></div>
+            <div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 2"></div>
+            <div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 3"></div>
+            <div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 4"></div>
+        </section>
+
+        <!-- ================= ÁREAS DE ANÚNCIOS ADICIONAIS ================= -->
+        <section class="secao-anuncios" aria-labelledby="titulo-anuncios-2">
+            <div class="anuncios-cabecalho"><h2 id="titulo-anuncios-2">Mais anunciantes</h2></div>
+            <div class="grade-anuncios" aria-label="Oito espaços reservados para anúncios">
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 9"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 10"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 11"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 12"></div>
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 13"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 14"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 15"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 16"></div>
+            </div>
+        </section>
+        <section class="faixa-avisos" aria-label="Espaços reservados para avisos e propagandas">
+            <div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 5"></div><div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 6"></div><div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 7"></div><div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 8"></div>
+        </section>
+
+        <section class="secao-anuncios" aria-labelledby="titulo-anuncios-3">
+            <div class="anuncios-cabecalho"><h2 id="titulo-anuncios-3">Mais anunciantes</h2></div>
+            <div class="grade-anuncios" aria-label="Oito espaços reservados para anúncios">
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 17"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 18"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 19"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 20"></div>
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 21"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 22"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 23"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 24"></div>
+            </div>
+        </section>
+        <section class="faixa-avisos" aria-label="Espaços reservados para avisos e propagandas">
+            <div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 9"></div><div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 10"></div><div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 11"></div><div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 12"></div>
+        </section>
+
+        <section class="secao-anuncios" aria-labelledby="titulo-anuncios-4">
+            <div class="anuncios-cabecalho"><h2 id="titulo-anuncios-4">Mais anunciantes</h2></div>
+            <div class="grade-anuncios" aria-label="Oito espaços reservados para anúncios">
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 25"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 26"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 27"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 28"></div>
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 29"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 30"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 31"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 32"></div>
+            </div>
+        </section>
+        <section class="faixa-avisos" aria-label="Espaços reservados para avisos e propagandas">
+            <div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 13"></div><div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 14"></div><div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 15"></div><div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 16"></div>
+        </section>
+
+        <section class="secao-anuncios" aria-labelledby="titulo-anuncios-5">
+            <div class="anuncios-cabecalho"><h2 id="titulo-anuncios-5">Mais anunciantes</h2></div>
+            <div class="grade-anuncios" aria-label="Oito espaços reservados para anúncios">
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 33"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 34"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 35"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 36"></div>
+                <div class="encaixe-anuncio" aria-label="Espaço para anúncio 37"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 38"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 39"></div><div class="encaixe-anuncio" aria-label="Espaço para anúncio 40"></div>
+            </div>
+        </section>
+        <section class="faixa-avisos" aria-label="Espaços reservados para avisos e propagandas">
+            <div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 17"></div><div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 18"></div><div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 19"></div><div class="encaixe-aviso" aria-label="Espaço para aviso ou propaganda 20"></div>
+        </section>
+        </div>
+    </main>
 
     <!-- ================= RODAPÉ ================= -->
     <footer class="rodape">
@@ -452,7 +881,7 @@
 
             <nav class="rodape-coluna" aria-label="Links institucionais">
                 <a href="#">Termos de Contrato</a>
-                <a href="#">Fale conosco</a>
+                <a href="#">Fale conosco SAC</a>
                 <a href="#">Política de Privacidade</a>
                 <a href="#">Cookies</a>
                 <a href="#">Segurança</a>
@@ -466,10 +895,8 @@
                 <a href="#">Centro Oeste</a>
             </nav>
 
-            <div class="rodape-vazio" aria-hidden="true"></div>
-
-            <div class="rodape-social">
-                <a href="#" class="denuncie">Denuncie Anúncio<br>Aqui</a>
+            <div class="rodape-denuncia">
+                <button type="button" class="botao-denuncia">Denuncie anúncios<br>aqui</button>
             </div>
 
         </div>
